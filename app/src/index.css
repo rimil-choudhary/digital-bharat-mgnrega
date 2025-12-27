@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cover bg-center bg-no-repeat min-h-screen;
+  background-image: url('https://i.ibb.co/mXKDM7p/village-bg.jpg'); /* replace if you have your own image */
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+}
